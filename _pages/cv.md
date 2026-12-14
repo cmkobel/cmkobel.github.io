@@ -49,8 +49,8 @@ redirect_from:
 **Clinical Medicine,**  
 **Faculty of Health, Aarhus University (AU), Denmark.**
   - Characterization of antimicrobial resistance in pathogenic bacteria.
-  - AI pipeline architecture. 
-  - Agent harness design. 
+  - Deep learning pipelines. 
+  - Agent harness design.
 
 
 ### December 2025 - November 2026: Postdoctoral Researcher
