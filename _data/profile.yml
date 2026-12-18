@@ -13,12 +13,12 @@ links:
     url: https://orcid.org/0000-0002-4461-1159
   - title: PubMed
     url: https://pubmed.ncbi.nlm.nih.gov/?term=Kobel+CM&cauthor_id=37149537
-  - title: GitHub
-    url: https://github.com/cmkobel
-  - title: Codeberg
-    url: https://codeberg.org/cmkobel
   - title: GitLab
     url: https://gitlab.com/cm2kobel
+  - title: Codeberg
+    url: https://codeberg.org/cmkobel
+  - title: GitHub
+    url: https://github.com/cmkobel
   - title: Bluesky
     url: https://bsky.app/profile/cmkobel.bsky.social
   - title: LinkedIn
