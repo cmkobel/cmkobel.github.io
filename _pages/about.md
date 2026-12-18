@@ -44,7 +44,8 @@ I'm a bioinformatician in multi-omics integration seeking to distill biological 
 
 Contributor to the code base of the following open source projects.
 
-  - [CompareM2 - Genomes-to-report pipeline](https://comparem2.readthedocs.io) 
+  - [CompareM2 - Genomes-to-report pipeline](https://comparem2.readthedocs.io)
+  - [Socratic Learning - Agent harness](https://gitlab.com/cm2kobel/socratic-learning)
   - [Snakemake - Workflow management system](https://snakemake.github.io/) 
   - [GTDB-Tk - Taxonomic classification](https://ecogenomics.github.io/GTDBTk/) 
 
