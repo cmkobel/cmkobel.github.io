@@ -3,7 +3,7 @@ photo        : /images/profile.jpg        # full size, opened when the photo is 
 photo_small  : /images/profile-small.jpg  # shown on the page (320 px wide)
 bio          : "Bioinformatician in Multi-Omics Integration"
 employer     : "Aarhus University"
-employer_url : "https://mbg.au.dk/en/contact/staff-and-students/show/person/cmkobel@mbg.au.dk"
+employer_url : "https://www.au.dk/en/carlkobel@clin.au.dk"
 location     : "Denmark"
 
 links:
