@@ -10,7 +10,7 @@ redirect_from:
 
 <!-- I'm a bioinformatician with the perspective that microbiomes are largely undervalued, and that we should better understand the minute interactions within them. I have a big data inspired approach, enjoy tinkering with hardware, and like to build parallelizable bioinformatics pipelines to gain insights into large multi-omic microbiome datasets. -->
 
-I'm a bioinformatician in multi-omics integration seeking to distill biological interpretations of multi-modal large-scale experimental data. I use dimensionality reduction and deep learning to identify concrete biological factors from noisy datasets. Meta-omics (microbes) play a key role in my work, and I currently focus on the proteomes of pathogenic bacteria at [BiRC](https://birc.au.dk/personnel), at Aarhus University.
+I'm a bioinformatician in multi-omics integration seeking to distill biological interpretations of multi-modal large-scale experimental data. I use dimensionality reduction and deep learning to identify concrete biological factors from noisy datasets. Meta-omics (microbes) play a key role in my work, and I currently focus on the proteomes of pathogenic bacteria.
 
 ## Selected works
 
